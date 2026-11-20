@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เข้าสู่ระบบ | Enterprise Portal</title>
+    <!-- เชื่อมต่อไฟล์ CSS -->
+    <link rel="stylesheet" href="../src/css/style.css">
+    <!-- เชื่อมต่อฟอนต์ Inter สำหรับความสวยงามระดับ Enterprise -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-surface">
+    <main class="login-wrapper">
+        <section class="login-card">
+            <div class="login-header">
+                <!-- สามารถใส่ Logo ตรงนี้ได้ -->
+                <div class="brand-logo">EP</div>
+                <h1>ยินดีต้อนรับกลับมา</h1>
+                <p>เข้าสู่ระบบเพื่อจัดการบัญชีองค์กรของคุณ</p>
+            </div>
+
+            <form id="loginForm" class="login-form">
+                <div class="input-group">
+                    <label for="email">อีเมลองค์กร</label>
+                    <input type="email" id="email" name="email" placeholder="name@company.com" required autocomplete="email">
+                </div>
+
+                <div class="input-group">
+                    <label for="password">รหัสผ่าน</label>
+                    <input type="password" id="password" name="password" placeholder="••••••••" required autocomplete="current-password">
+                </div>
+
+                <div class="form-actions">
+                    <div class="remember-me">
+                        <input type="checkbox" id="remember">
+                        <label for="remember">จดจำฉันไว้ในระบบ</label>
+                    </div>
+                    <a href="#" class="forgot-password">ลืมรหัสผ่าน?</a>
+                </div>
+
+                <button type="submit" id="submitBtn" class="btn-primary">
+                    <span class="btn-text">เข้าสู่ระบบ</span>
+                    <span class="loader" style="display: none;"></span>
+                </button>
+            </form>
+            
+            <div class="login-footer">
+                <p>ยังไม่มีบัญชีผู้ใช้งาน? <a href="#">ติดต่อผู้ดูแลระบบ</a></p>
+            </div>
+        </section>
+    </main>
+
+    <!-- เชื่อมต่อไฟล์ JavaScript -->
+    <script type="module" src="../src/js/app.js" defer></script>
+</body>
+</html>
